@@ -42,10 +42,11 @@ html, body {
 .app-logo-link { display: block; }
 .app-actions { display: flex; align-items: center; gap: 14px; align-self: flex-end; margin-bottom: 10px; }
 .app-power { height: 30px; width: 30px; display: block; }
-.app-home, .app-back { display: block; height: 30px; width: 30px; }
-.app-home svg, .app-back svg { display: block; }
+.app-home, .app-back, .app-help { display: block; height: 30px; width: 30px; }
+.app-home svg, .app-back svg, .app-help svg { display: block; }
 .app-home:hover svg path, .app-home:focus svg path,
-.app-back:hover svg path, .app-back:focus svg path { stroke: #000; }
+.app-back:hover svg path, .app-back:focus svg path,
+.app-help:hover svg path, .app-help:focus svg path { stroke: #000; }
 .app-logout { margin: 0; }
 .app-user { font-weight: 500; color: #000; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
